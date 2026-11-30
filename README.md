@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 ## Union-Find
 |  |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0552-student-attendance-record-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0552-student-attendance-record-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
@@ -256,4 +260,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
