@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 ## Counting
 |  |
 | ------- |
