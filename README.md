@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
