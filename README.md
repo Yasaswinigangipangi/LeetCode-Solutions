@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -103,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
