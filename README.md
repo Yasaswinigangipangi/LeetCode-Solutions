@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -109,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
