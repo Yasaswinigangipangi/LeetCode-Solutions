@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0287-find-the-duplicate-number](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -343,4 +346,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
