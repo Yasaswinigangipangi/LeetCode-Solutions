@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
 | [0682-baseball-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0682-baseball-game) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Depth-First Search
 |  |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0342-power-of-four](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
@@ -167,11 +171,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
 | ------- |
@@ -386,4 +392,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
