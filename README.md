@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
 | [0682-baseball-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0682-baseball-game) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -71,11 +74,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
 | ------- |
@@ -173,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
@@ -182,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0521-longest-uncommon-subsequence-i) |
+| [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Counting
 |  |
 | ------- |
