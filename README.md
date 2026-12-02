@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
+| [0682-baseball-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [3360-stone-removal-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Trie
 |  |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0173-binary-search-tree-iterator](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
