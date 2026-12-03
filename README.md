@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0785-is-graph-bipartite](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [0407-trapping-rain-water-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Tree
 |  |
