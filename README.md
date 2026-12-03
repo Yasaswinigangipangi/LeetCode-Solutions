@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0506-relative-ranks](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
+| [0355-design-twitter](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0876-middle-of-the-linked-list](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0496-next-greater-element-i](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -336,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0355-design-twitter](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Yasaswinigangipangi/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Knapsack Problem
